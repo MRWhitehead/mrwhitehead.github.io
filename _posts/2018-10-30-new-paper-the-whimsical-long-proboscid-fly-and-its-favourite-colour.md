@@ -40,7 +40,11 @@ An interesting fact about flowers that are pollinated by long-proboscid flies, i
 
 To test this, I took advantage of just how easy it is to bamboozle these flies. With a home-made artificial flower, painted to match the pink and white flowers visited by the fly, anyone can fool a fly into attempting to feed. So I mounted a pink and a white model to my “interview stick”, and travelled across the <a href="https://flic.kr/p/jUhhih">rugged Drakensberg Mountains</a> to interview various populations of flies. In each location, I recorded whether the local flies preferred probing the pink or white model flower, as well as the <a href="/2014/02/13/roses-reflect-greatest-above-620-nm-violets-reflect-at-420-480-nm/">colour</a> and species of flower that the flies were using for nectar there.
 
-[gallery ids="747,748,749" type="rectangular"]
+<div class="gallery">
+<figure><a href="/wp-content/uploads/2018/10/choice3.jpg"><img src="/wp-content/uploads/2018/10/choice3.jpg" alt="choice3" loading="lazy"></a></figure>
+<figure><a href="/wp-content/uploads/2018/10/choice2.jpg"><img src="/wp-content/uploads/2018/10/choice2.jpg" alt="choice2" loading="lazy"></a></figure>
+<figure><a href="/wp-content/uploads/2018/10/choice1.jpg"><img src="/wp-content/uploads/2018/10/choice1.jpg" alt="choice1" loading="lazy"></a></figure>
+</div>
 The results were clear. Flies used to feeding mainly on pink flowers preferred the pink model. Flies that fed mainly on white flowers preferred the white model. And flies that fed on both pink, white, and violet flowers, showed no clear preference between pink and white.
 
 <figure class="wp-caption"><img class="alignnone size-full wp-image-756" src="/wp-content/uploads/2018/10/figure3choicev5.jpg" alt="Figure3ChoiceV5" width="5793" height="3182" /> Figure 3 from Whitehead <em>et al </em>(2018): <strong>Pink-white preference for flies at seven sites.</strong> The x-axis shows colour preference, with pink on the right, white on the left. Measured preference at seven sites is represented, with the colour of local nectar sources depicted in the small pie charts.</figure>

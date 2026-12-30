@@ -17,4 +17,7 @@ The latest of Australia's sexually deceptive orchids that I have seen (below) a
 
 Flowering this year is one of the best seasons of recent times both east and west of the country. So if you're in Australia, don't miss the chance to get out bush and enjoy it.
 
-[gallery ids="376,377" type="rectangular"]
+<div class="gallery">
+<figure><a href="/wp-content/uploads/2016/09/img_1729.jpg"><img src="/wp-content/uploads/2016/09/img_1729.jpg" alt="Caleana major" loading="lazy"></a><figcaption>Caleana major</figcaption></figure>
+<figure><a href="/wp-content/uploads/2016/09/img_1739.jpg"><img src="/wp-content/uploads/2016/09/img_1739.jpg" alt="Caladenia clavigera" loading="lazy"></a><figcaption>Caladenia clavigera</figcaption></figure>
+</div>

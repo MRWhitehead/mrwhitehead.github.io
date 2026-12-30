@@ -1,0 +1,8 @@
+# WordPress exports hold drafts and commenters' email/IP addresses: never publish
+*.xml
+!feed.xml
+*.tar
+*.zip
+media-export*/
+_site/
+.jekyll-cache/

@@ -1,7 +1,16 @@
 title: Michael Whitehead
+description: Plants, pollination, evolution, ecology, natural history.
+# Change to https://michaelwhitehead.net once the domain points here
+url: https://mrwhitehead.github.io
 markdown: kramdown
 kramdown:
   input: GFM
-plugins: []
+plugins:
+  - jekyll-feed
+feed:
+  excerpt_only: true
 exclude:
-  - wordpress.xml
+  - "*.xml"
+  - "*.tar"
+  - "*.zip"
+  - media-export*

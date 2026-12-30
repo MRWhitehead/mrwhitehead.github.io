@@ -15,7 +15,7 @@ In the interests of publishing negative results and sharing my yeast capture met
 <em>9 April 2020</em>
 The yellow gum (<em>Eucalyptus leucoxylon</em>) in my Melbourne front yard is currently going bonkers. Every day its teeming with lorikeets, bees, and flies, which I assume must be moving nectar-inhabiting microbes around, spiking the very open nectaries with potentially useful fermenters.
 
-<img class="alignnone size-full wp-image-999" src="/wp-content/uploads/2020/07/img_20200330_143503.jpg" alt="IMG_20200330_143503" width="3840" height="2160" />
+<img class="alignnone size-full wp-image-999" src="/wp-content/uploads/2020/07/img_20200330_143503-e1596182023729.jpg" alt="IMG_20200330_143503" width="3840" height="2160" />
 
 I clipped off several branchlets with fresh-looking flowers, and brought them inside, careful to not handle or touch the flowers I was going to use for capture. In my improvised biological safety cabinet (stove-top, gas hob on low, extraction fan on), I picked flowers off with flame-sterilized forceps and dumped them into four sterile jars of media, each jar had two flowers in about 80mL. All incubation took place in a warm spot above the heat lamp in the python’s tank. The jars probably cycle through swings from 10 - 25 degrees C.
 

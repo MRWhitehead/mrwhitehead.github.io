@@ -18,7 +18,7 @@ My project employs <a href="https://github.com/roblanf/raspberrytrap">custom cam
 
 The video below shows bird visitation by a number of honeyeater species, as well as the way in which floral morphology excludes bee pollinators from accessing pollen or nectar in <em>Styphelia stomarrhena</em>.
 
-[youtube https://www.youtube.com/watch?v=fvPg0uDEknc&amp;w=560&amp;h=315]
+<div class="video"><iframe src="https://www.youtube.com/embed/fvPg0uDEknc" title="YouTube video" allowfullscreen></iframe></div>
 
 <figure class="wp-caption"><img class="alignnone size-full wp-image-891" src="/wp-content/uploads/2019/10/img2-xerophyllum.jpg" alt="IMG2 Xerophyllum" width="3960" height="2640" /> <em>Styphelia xerophylla </em>is the sister species to <em>S. stomarrhena</em> and has evolved a tight relationship with a single species of native bee: <em>Leioproctus macmillanii</em>. </figure>
 
@@ -26,11 +26,11 @@ The video below shows bird visitation by a number of honeyeater species, as well
 
 The videos below show motion-captured footage of the native pollinator of <em>Styphelia xerophyllum</em>, a female native bee (<em>Leioproctus macmillani</em>).
 
-[youtube https://www.youtube.com/watch?v=fFMUBg4CzC4&amp;w=560&amp;h=315]
+<div class="video"><iframe src="https://www.youtube.com/embed/fFMUBg4CzC4" title="YouTube video" allowfullscreen></iframe></div>
 
 However the flowers are also visited by introduced honeybees (<em>Apis mellifera</em>).
 
-[youtube https://www.youtube.com/watch?v=epl5Z5_Ao5A&amp;w=560&amp;h=315]
+<div class="video"><iframe src="https://www.youtube.com/embed/epl5Z5_Ao5A" title="YouTube video" allowfullscreen></iframe></div>
 
 &nbsp;
 

@@ -17,7 +17,5 @@ author: "michaelrwhitehead"
 <!-- /wp:paragraph -->
 
 <!-- wp:embed {"url":"https://vimeo.com/466949897","type":"video","providerNameSlug":"vimeo","responsive":true,"className":"wp-embed-aspect-16-9 wp-has-aspect-ratio"} -->
-<figure class="wp-block-embed is-type-video is-provider-vimeo wp-block-embed-vimeo wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
-https://vimeo.com/466949897
-</div></figure>
+<figure class="wp-block-embed is-type-video is-provider-vimeo wp-block-embed-vimeo wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper"><div class="video"><iframe src="https://player.vimeo.com/video/466949897" title="Vimeo video" allowfullscreen></iframe></div></div></figure>
 <!-- /wp:embed -->

@@ -12,4 +12,4 @@ The slides from my recent departmental seminar at the ANU are below.
 
 The first half of the talk concentrates on plant-pollinator interactions, floral guilds and floral evolution. The second half is a slideshow of vistas, creatures and plants I encountered in my work.
 
-[slideshare id=35503806&style=border:1px solid #CCC; border-width:1px 1px 0; margin-bottom:5px; max-width: 100%;&sc=no]
+<div class="video"><iframe src="https://www.slideshare.net/slideshow/embed_code/35503806" title="Slides" allowfullscreen></iframe></div>
