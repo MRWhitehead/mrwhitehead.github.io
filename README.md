@@ -15,8 +15,6 @@ Links below for a collection of things I've done, made, and seen:
 
 - Some projects about the little village I call home:  [Gundaroo Community Survey](gundaroo_survey.html) / [Gundaroo Village Historic Slider](gundaroo67.html)
 
-- I used to be an academic, here's the website from that era of my work: [michaelwhitehead.net](http://michaelwhitehead.net)
-
 - An article and data-viz I co-authored with my friend Nick at The Guardian: [Interactive Dog Breed Genetics](https://www.theguardian.com/news/datablog/ng-interactive/2020/oct/25/interactive-see-how-your-favourite-dog-breeds-are-related-to-each-other)
 
 - A story I wrote about my passion for trees: [The sexy gum: A love story](https://theconversation.com/the-sexy-gum-a-love-story-115363)
