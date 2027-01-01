@@ -94,16 +94,16 @@ h2 {
 
 .player {
   display: grid;
-  grid-template-columns: 34px 64px 120px 1fr 104px 100px;
+  grid-template-columns: 34px 80px 120px 1fr 104px 100px;
   align-items: center;
   gap: 12px;
   margin-bottom: 10px;
-  padding: 8px 14px;
+  padding: 4px 14px;
   background: var(--panel);
   border: 4px solid var(--colour);
 }
 .place { color: var(--colour); font-size: 26px; }
-.sprite { width: 64px; height: 64px; image-rendering: pixelated; }
+.sprite { width: 80px; height: 80px; margin-bottom: -4px; image-rendering: pixelated; }
 .name { font-size: 22px; }
 .bar { height: 24px; padding: 2px; background: #222; border: 3px solid #fff; }
 .bar i {
@@ -162,12 +162,12 @@ td.key { color: var(--yellow); }
   .cabinet { padding: 14px 10px; border-width: 4px; outline-width: 2px; }
   .banner { min-height: 60px; }
   .player {
-    grid-template: "place sprite name points" "place sprite bar gap" / 22px 48px 1fr 84px;
+    grid-template: "place sprite name points" "place sprite bar gap" / 22px 60px 1fr 84px;
     gap: 4px 10px;
     padding: 8px;
   }
   .place { grid-area: place; font-size: 20px; }
-  .sprite { grid-area: sprite; width: 48px; height: 48px; }
+  .sprite { grid-area: sprite; width: 60px; height: 60px; }
   .name { grid-area: name; font-size: 16px; }
   .bar { grid-area: bar; height: 18px; }
   .points { grid-area: points; font-size: 22px; }
