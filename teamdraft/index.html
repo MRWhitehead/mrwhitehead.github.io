@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Team Draft Jam</title>
+  <meta name="description" content="Live scoreboard for the Liam, Jono and Mike NBA team draft.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'%3E%3Cpath fill='%23ff8a00' d='M2 0h4v1h1v1h1v4H7v1H6v1H2V7H1V6H0V2h1V1h1z'/%3E%3Cpath d='M0 4h8M4 0v8' stroke='%23000' stroke-width='.6'/%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/press-start-2p.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="cabinet">
+    <div class="bulbs" aria-hidden="true"></div>
+    <h1>Team Draft <span>Jam</span></h1>
+    <p class="season" id="season">&nbsp;</p>
+
+    <canvas id="court" width="256" height="96" aria-hidden="true"></canvas>
+    <p class="banner" id="banner"><span>Loading</span></p>
+    <noscript><p class="banner">This scoreboard needs JavaScript</p></noscript>
+
+    <section aria-labelledby="scores-title">
+      <h2 id="scores-title">Scoreboard</h2>
+      <ol id="scores"></ol>
+    </section>
+
+    <section aria-labelledby="draft-title">
+      <h2 id="draft-title">Draft board</h2>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Pick</th>
+            <th scope="col">Player</th>
+            <th scope="col">Team</th>
+            <th scope="col"><abbr title="Picked to win or lose">W/L</abbr></th>
+            <th scope="col" class="record">Record</th>
+            <th scope="col"><abbr title="Points">Pts</abbr></th>
+            <th scope="col">Value</th>
+          </tr>
+        </thead>
+        <tbody id="draft"></tbody>
+      </table>
+      <p class="note">Value is pick number minus performance rank. Plus is a steal, minus is a bust.</p>
+    </section>
+
+    <p class="updated" id="updated"></p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

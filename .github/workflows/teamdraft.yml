@@ -1,0 +1,45 @@
+name: Team draft results
+
+on:
+  schedule:
+    # 5:45 pm and 9 pm in Canberra during daylight saving (UTC+11).
+    - cron: "45 6 * * *"
+    - cron: "0 10 * * *"
+  workflow_dispatch:
+  pull_request:
+    paths: ["teamdraft/**", "_teamdraft/**", ".github/workflows/teamdraft.yml"]
+
+concurrency:
+  group: teamdraft-${{ github.ref }}
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 -m unittest discover -s _teamdraft
+      - run: python3 _teamdraft/update_results.py --dry-run
+
+  update:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 _teamdraft/update_results.py
+      - name: Save new results
+        run: |
+          git add teamdraft/results.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update team draft results"
+          git pull --rebase
+          git push
